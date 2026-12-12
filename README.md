@@ -27,6 +27,8 @@
 <!-- Quick Navigation Bar -->
 <p>
   <a href="#-about-me"><b>About Me</b></a> &nbsp;|&nbsp;
+  <a href="#toolchain"><b>Toolchain</b></a> &nbsp;|&nbsp;
+  <a href="#-contribution-activity"><b>Contribution Activity</b></a> &nbsp;|&nbsp;
   <a href="#featured-enterprise-repositories--architecture-projects"><b>Featured Repos</b></a> &nbsp;|&nbsp;
   <a href="#architectural-pillars"><b>Pillars</b></a> &nbsp;|&nbsp;
   <a href="#1-global-edge--active-active-dual-region-topology"><b>Edge &amp; Dual-Region</b></a> &nbsp;|&nbsp;
@@ -34,7 +36,7 @@
   <a href="#3-zero-trust-security-perimeter--data-protection"><b>Zero-Trust Security</b></a> &nbsp;|&nbsp;
   <a href="#4-governance-iac--devsecops-ci-cd-standards"><b>Governance &amp; CI/CD</b></a> &nbsp;|&nbsp;
   <a href="#5-migration-finops--observability-framework"><b>Migration &amp; FinOps</b></a> &nbsp;|&nbsp;
-  <a href="#toolchain--live-github-analytics"><b>Toolchain &amp; Stats</b></a>
+  <a href="#live-github-analytics"><b>GitHub Stats</b></a>
 </p>
 
 <!-- Contact & Profile Views Badges -->
@@ -73,6 +75,31 @@ Recognition    : Excellent Employee Award & Multiple Recognition Awards
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:00D2FF&height=3" width="100%" />
+
+## Toolchain
+
+| Domain | Technologies & Platforms |
+| :--- | :--- |
+| **Cloud & Networking** | ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Front Door](https://img.shields.io/badge/Azure%20Front%20Door-0089D6?style=flat-square&logo=microsoftazure&logoColor=white) ![AppGW WAF](https://img.shields.io/badge/App%20Gateway%20WAF-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![VNet & ILB](https://img.shields.io/badge/VNet%20%7C%20NSG%20%7C%20ILB-005A9E?style=flat-square&logo=microsoftazure&logoColor=white) |
+| **Security & Governance** | ![Azure Firewall](https://img.shields.io/badge/Azure%20Firewall-EF4444?style=flat-square&logo=microsoftazure&logoColor=white) ![VPN Gateway](https://img.shields.io/badge/VPN%20Gateway-0EA5E9?style=flat-square&logo=microsoftazure&logoColor=white) ![Bastion](https://img.shields.io/badge/Azure%20Bastion-10B981?style=flat-square&logo=microsoftazure&logoColor=white) ![Key Vault](https://img.shields.io/badge/Azure%20Key%20Vault-F59E0B?style=flat-square&logo=microsoftazure&logoColor=white) ![Azure Policy](https://img.shields.io/badge/Azure%20Policy-7C3AED?style=flat-square&logo=microsoftazure&logoColor=white) |
+| **IaC & DevSecOps** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![TFLint & tfsec](https://img.shields.io/badge/TFLint%20%2B%20tfsec-0EA5E9?style=flat-square) ![Trivy & Gitleaks](https://img.shields.io/badge/Trivy%20%2B%20Gitleaks-1904DA?style=flat-square) |
+| **Automation & Observability** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor%20%2B%20KQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+<br />
+
+### 🐍 Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3" width="100%" />
 
 ## Featured Enterprise Repositories & Architecture Projects
 
@@ -288,16 +315,7 @@ Workloads transition into the active-active dual-region topology across structur
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:00D2FF&height=3" width="100%" />
 
-## Toolchain & Live GitHub Analytics
-
-| Domain | Technologies & Platforms |
-| :--- | :--- |
-| **Cloud & Networking** | ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Front Door](https://img.shields.io/badge/Azure%20Front%20Door-0089D6?style=flat-square&logo=microsoftazure&logoColor=white) ![AppGW WAF](https://img.shields.io/badge/App%20Gateway%20WAF-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![VNet & ILB](https://img.shields.io/badge/VNet%20%7C%20NSG%20%7C%20ILB-005A9E?style=flat-square&logo=microsoftazure&logoColor=white) |
-| **Security & Governance** | ![Azure Firewall](https://img.shields.io/badge/Azure%20Firewall-EF4444?style=flat-square&logo=microsoftazure&logoColor=white) ![VPN Gateway](https://img.shields.io/badge/VPN%20Gateway-0EA5E9?style=flat-square&logo=microsoftazure&logoColor=white) ![Bastion](https://img.shields.io/badge/Azure%20Bastion-10B981?style=flat-square&logo=microsoftazure&logoColor=white) ![Key Vault](https://img.shields.io/badge/Azure%20Key%20Vault-F59E0B?style=flat-square&logo=microsoftazure&logoColor=white) ![Azure Policy](https://img.shields.io/badge/Azure%20Policy-7C3AED?style=flat-square&logo=microsoftazure&logoColor=white) |
-| **IaC & DevSecOps** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![TFLint & tfsec](https://img.shields.io/badge/TFLint%20%2B%20tfsec-0EA5E9?style=flat-square) ![Trivy & Gitleaks](https://img.shields.io/badge/Trivy%20%2B%20Gitleaks-1904DA?style=flat-square) |
-| **Automation & Observability** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor%20%2B%20KQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-
-<br />
+## Live GitHub Analytics
 
 <div align="center">
 
@@ -329,16 +347,6 @@ Workloads transition into the active-active dual-region topology across structur
 <a href="https://github.com/arjunxmishra525">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arjunxmishra525&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=00D2FF&area=true&hide_border=false&border_color=1E293B" width="100%" alt="GitHub Activity Graph" />
 </a>
-
-<br /><br />
-
-### 🐍 Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" width="100%" />
-</picture>
 
 <br />
 
