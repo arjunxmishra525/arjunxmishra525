@@ -57,20 +57,19 @@
 ```yaml
 Name           : Arjun Mishra
 Role           : DevSecOps Engineer | Cloud Solutions Architect
-Location       : Noida, Uttar Pradesh
-Specialization : Azure DevOps · Terraform (IaC) · Monitoring & Observability
+Location       : Noida, India
+Experience     : July 2015 – Present (11+ Years IT | 6+ Years Azure DevOps & Cloud)
+Specialization : Azure DevOps · Modular Terraform (IaC) · DevSecOps · Cloud Architecture & Observability
 Core Focus     :
-  - Application health monitoring & performance triage
-  - Incident response & alert correlation with recent release changes
-  - Policy-update & daily alert-distribution workflow management
-  - Infrastructure as Code (IaC) with reusable modular Terraform & remote state management
-  - YAML-based multi-stage CI/CD pipelines with approval gates & drift detection
-  - DevSecOps static & secret scanning gates using TFLint, tfsec, Trivy & Gitleaks
-  - Zero-Trust Azure IaaS, Hub-and-Spoke / Multi-Region VNet, NSG, WAF, Firewall & Bastion
-  - Identity & Data Protection with RBAC, Azure Policy, Key Vault & Private Endpoints
-  - Production support, Major Incident Management, Root Cause Analysis (RCA) & Disaster Recovery
-Experience     : July 2015 – Present
-Awards         : Excellent Employee Award & Appreciation Certificate from CTO
+  - Reusable Terraform IaC modules, multi-environment promotion & remote state locking
+  - Multi-stage YAML CI/CD pipelines with approval gates, cost estimation & drift detection
+  - Shift-left DevSecOps security gates & secret hygiene (TFLint, tfsec, Trivy, Checkov, Gitleaks)
+  - Zero-Trust Azure networking (Hub-and-Spoke & Multi-Region VNet, NSG, WAF, Firewall, Bastion)
+  - Cloud governance, RBAC, Azure Policy, Key Vault secret rotation & Storage Private Endpoints
+  - Application & infrastructure observability, SLA/SLO telemetry & performance triage
+  - Release-correlated incident response, Major Incident Management & Root Cause Analysis (RCA)
+  - Automated policy governance, alert-routing workflows & BCDR / Disaster Recovery readiness
+Recognition    : Excellent Employee Award & CTO Certificate of Appreciation
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:00D2FF&height=3" width="100%" />
