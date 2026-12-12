@@ -58,7 +58,7 @@
 Name           : Arjun Mishra
 Role           : DevSecOps Engineer | Cloud Solutions Architect
 Location       : Noida, India
-Experience     : July 2015 – Present (11+ Years IT | 6+ Years Azure DevOps & Cloud)
+Experience     : July 2015 – Present (11+ Years IT)
 Specialization : Azure DevOps · Modular Terraform (IaC) · DevSecOps · Cloud Architecture & Observability
 Core Focus     :
   - Reusable Terraform IaC modules, multi-environment promotion & remote state locking
