@@ -305,6 +305,16 @@ Workloads transition into the active-active dual-region topology across structur
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arjunxmishra525&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=00D2FF&area=true&hide_border=false&border_color=1E293B" width="100%" alt="GitHub Activity Graph" />
 </a>
 
+<br /><br />
+
+### 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/arjunxmishra525/arjunxmishra525/output/github-snake.svg" width="100%" />
+</picture>
+
 <br />
 
 <!-- Waving Footer Banner -->
