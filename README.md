@@ -56,7 +56,7 @@
 
 ```yaml
 Name           : Arjun Mishra
-Role           : DevSecOps Engineer | Cloud Solutions Architect
+Role           : DevSecOps Engineer And Cloud Solutions Architect
 Location       : Noida, India
 Experience     : July 2015 – Present
 Specialization : Azure DevOps · Modular Terraform (IaC) · DevSecOps · Cloud Architecture & Observability
