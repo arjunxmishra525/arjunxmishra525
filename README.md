@@ -26,6 +26,7 @@
 
 <!-- Quick Navigation Bar -->
 <p>
+  <a href="#-about-me"><b>About Me</b></a> &nbsp;|&nbsp;
   <a href="#featured-enterprise-repositories--architecture-projects"><b>Featured Repos</b></a> &nbsp;|&nbsp;
   <a href="#architectural-pillars"><b>Pillars</b></a> &nbsp;|&nbsp;
   <a href="#1-global-edge--active-active-dual-region-topology"><b>Edge &amp; Dual-Region</b></a> &nbsp;|&nbsp;
@@ -48,6 +49,31 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3" width="100%" />
+
+## 👨‍💻 About Me
+
+> **DevSecOps Engineer & Cloud Solutions Architect** with **11 years of overall IT experience**, including **6 years of hands-on experience** in **Azure DevOps**, **Terraform**, **CI/CD**, and **Azure infrastructure automation**. Experienced in designing and managing **Azure IaaS**, **Hub-and-Spoke & Multi-Region networking**, **RBAC**, **Azure Storage**, **Key Vault**, **monitoring**, and **Disaster Recovery** solutions. Hands-on experience in developing **YAML-based CI/CD pipelines**, **reusable Terraform modules**, **remote state management**, and **infrastructure security** using **TFLint**, **tfsec**, **Trivy**, and **Gitleaks**, alongside **production support**, **incident management**, **RCA**, and secure cloud infrastructure delivery.
+
+```yaml
+Name           : Arjun Mishra
+Role           : DevSecOps Engineer | Cloud Solutions Architect
+Location       : Noida, Uttar Pradesh
+Specialization : Azure DevOps · Terraform (IaC) · Monitoring & Observability
+Core Focus     :
+  - Application health monitoring & performance triage
+  - Incident response & alert correlation with recent release changes
+  - Policy-update & daily alert-distribution workflow management
+  - Infrastructure as Code (IaC) with reusable modular Terraform & remote state management
+  - YAML-based multi-stage CI/CD pipelines with approval gates & drift detection
+  - DevSecOps static & secret scanning gates using TFLint, tfsec, Trivy & Gitleaks
+  - Zero-Trust Azure IaaS, Hub-and-Spoke / Multi-Region VNet, NSG, WAF, Firewall & Bastion
+  - Identity & Data Protection with RBAC, Azure Policy, Key Vault & Private Endpoints
+  - Production support, Major Incident Management, Root Cause Analysis (RCA) & Disaster Recovery
+Experience     : July 2015 – Present
+Awards         : Excellent Employee Award & Appreciation Certificate from CTO
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:00D2FF&height=3" width="100%" />
 
 ## Featured Enterprise Repositories & Architecture Projects
 
@@ -269,7 +295,7 @@ Workloads transition into the active-active dual-region topology across structur
 | :--- | :--- |
 | **Cloud & Networking** | ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Front Door](https://img.shields.io/badge/Azure%20Front%20Door-0089D6?style=flat-square&logo=microsoftazure&logoColor=white) ![AppGW WAF](https://img.shields.io/badge/App%20Gateway%20WAF-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![VNet & ILB](https://img.shields.io/badge/VNet%20%7C%20NSG%20%7C%20ILB-005A9E?style=flat-square&logo=microsoftazure&logoColor=white) |
 | **Security & Governance** | ![Azure Firewall](https://img.shields.io/badge/Azure%20Firewall-EF4444?style=flat-square&logo=microsoftazure&logoColor=white) ![VPN Gateway](https://img.shields.io/badge/VPN%20Gateway-0EA5E9?style=flat-square&logo=microsoftazure&logoColor=white) ![Bastion](https://img.shields.io/badge/Azure%20Bastion-10B981?style=flat-square&logo=microsoftazure&logoColor=white) ![Key Vault](https://img.shields.io/badge/Azure%20Key%20Vault-F59E0B?style=flat-square&logo=microsoftazure&logoColor=white) ![Azure Policy](https://img.shields.io/badge/Azure%20Policy-7C3AED?style=flat-square&logo=microsoftazure&logoColor=white) |
-| **IaC & DevSecOps** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy%20%2B%20Checkov-1904DA?style=flat-square) |
+| **IaC & DevSecOps** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![TFLint & tfsec](https://img.shields.io/badge/TFLint%20%2B%20tfsec-0EA5E9?style=flat-square) ![Trivy & Gitleaks](https://img.shields.io/badge/Trivy%20%2B%20Gitleaks-1904DA?style=flat-square) |
 | **Automation & Observability** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor%20%2B%20KQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 <br />
