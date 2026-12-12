@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F294A,100:00D2FF&height=210&section=header&text=Arjun%20Mishra&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Arjun Mishra Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F294A,100:00D2FF&height=210&section=header&text=Arjun%20Mishra&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Arjun Mishra Banner" />
 
 <br />
 
@@ -278,7 +278,7 @@ Workloads transition into the active-active dual-region topology across structur
 
 <!-- GitHub Profile Trophies -->
 <a href="https://github.com/arjunxmishra525">
-  <img src="https://github-profile-trophy.vercel.app/?username=arjunxmishra525&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=arjunxmishra525&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
 </a>
 
 <br /><br />
@@ -302,12 +302,12 @@ Workloads transition into the active-active dual-region topology across structur
 
 <!-- GitHub Activity Graph -->
 <a href="https://github.com/arjunxmishra525">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunxmishra525&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=00D2FF&area=true&hide_border=false&border_color=1E293B" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arjunxmishra525&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=00D2FF&area=true&hide_border=false&border_color=1E293B" width="100%" alt="GitHub Activity Graph" />
 </a>
 
 <br />
 
 <!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,55:0F294A,100:0A1120&height=120&section=footer&text=Built%20with%20Zero-Trust%20%26%20Modular%20IaC&fontSize=18&fontColor=E2E8F0&fontAlignY=68&font=Outfit" width="100%" alt="Footer Wave Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,55:0F294A,100:0A1120&height=120&section=footer&text=Built%20with%20Zero-Trust%20%2B%20Modular%20IaC&fontSize=18&fontColor=E2E8F0&fontAlignY=68&font=Outfit" width="100%" alt="Footer Wave Banner" />
 
 </div>
