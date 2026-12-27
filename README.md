@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F294A,100:00D2FF&height=210&section=header&text=Arjun%20Mishra&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Arjun Mishra Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F294A,100:00D2FF&height=210&section=header&text=Arjun%20Mishra&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Arjun Mishra Banner" />
 
 <br />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/arjunxmishra525">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=00D2FF&center=true&vCenter=true&width=900&lines=DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Multi-Region+Azure+3-Tier+Landing+Zone+Architect;Zero-Trust+WAF%2C+Firewall+%26+Bastion+Security+Lead" alt="Role Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=00D2FF&center=true&vCenter=true&width=900&lines=DevOps+Engineer+%26+Cloud+Solutions+Architect;Multi-Region+Azure+3-Tier+Landing+Zone+Architect;Zero-Trust+WAF%2C+Firewall+%26+Bastion+Security+Lead" alt="Role Typing SVG" />
 </a>
 <br />
 <a href="https://github.com/arjunxmishra525">
@@ -54,11 +54,11 @@
 
 ## 👨‍💻 About Me
 
-> **DevSecOps Engineer & Cloud Solutions Architect** with **11 years of overall IT experience**, including **6 years of hands-on experience** in **Azure DevOps**, **Terraform**, **CI/CD**, and **Azure infrastructure automation**. Experienced in designing and managing **Azure IaaS**, **Hub-and-Spoke & Multi-Region networking**, **RBAC**, **Azure Storage**, **Key Vault**, **monitoring**, and **Disaster Recovery** solutions. Hands-on experience in developing **YAML-based CI/CD pipelines**, **reusable Terraform modules**, **remote state management**, and **infrastructure security** using **TFLint**, **tfsec**, **Trivy**, and **Gitleaks**, alongside **production support**, **incident management**, **RCA**, and secure cloud infrastructure delivery.
+> **DevOps Engineer & Cloud Solutions Architect** with **11 years of overall IT experience**, including **6 years of hands-on experience** in **Azure DevOps**, **Terraform**, **CI/CD**, and **Azure infrastructure automation**. Experienced in designing and managing **Azure IaaS**, **Hub-and-Spoke & Multi-Region networking**, **RBAC**, **Azure Storage**, **Key Vault**, **monitoring**, and **Disaster Recovery** solutions. Hands-on experience in developing **YAML-based CI/CD pipelines**, **reusable Terraform modules**, **remote state management**, and **infrastructure security** using **TFLint**, **tfsec**, **Trivy**, and **Gitleaks**, alongside **production support**, **incident management**, **RCA**, and secure cloud infrastructure delivery.
 
 ```yaml
 Name           : Arjun Mishra
-Role           : DevSecOps Engineer And Cloud Solutions Architect
+Role           : DevOps Engineer And Cloud Solutions Architect
 Location       : Noida, India
 Experience     : July 2015 – Present
 Specialization : Azure DevOps · Modular Terraform (IaC) · DevSecOps · Cloud Architecture & Observability
